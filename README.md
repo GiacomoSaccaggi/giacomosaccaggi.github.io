@@ -1,6 +1,6 @@
 # Hey, I'm Giacomo 👋
 
-**Certified rabbit-hole explorer • Terminal dweller • Data Scientist & AI/ML Engineer | Open Source Contributor**
+**Not all who wander are lost — mostly just exploring Middle-earth and GitHub • Data Scientist & AI/ML Engineer | Open Source Contributor**
 
 I don't really do "surface level." If something catches my curiosity — whether it's how probabilistic data structures count billions of items in a few kilobytes, how to run local AI agents without leaking my API keys, or why a query takes 400ms instead of 40ms — I'll probably disappear for a weekend, read the source code, and come back with a new library or a pull request.
 
@@ -14,25 +14,6 @@ I don't really do "surface level." If something catches my curiosity — whether
 * **Making Data Go Brrr:** Obsessing over memory layouts, lazy evaluation, and blazing-fast data engines (**Rust**, **Python**, **Polars**, **DuckDB**).
 * **Math That Feels Like Magic:** Probabilistic sketching algorithms, statistics, and privacy-preserving analytics.
 * **Automating My Own House:** Soldering custom **Arduino/IoT** gadgets, tweaking **Home Assistant**, and breaking my self-hosted setup at 2 AM just to fix it by 3 AM.
-
----
-
-### 🌋 The Chronicles of My Commits
-*(One does not simply push to `main` on a Friday evening...)*
-
-<p align="center">
-  <a href="https://github.com/GiacomoSaccaggi">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=GiacomoSaccaggi&bg_color=0d1117&color=f59e0b&line=dc2626&point=fbbf24&area=true&area_color=7f1d1d&hide_border=true&radius=8&custom_title=Forged%20in%20the%20Fires%20of%20Mount%20Doom" alt="Forged in the Fires of Mount Doom" />
-  </a>
-</p>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=giacomosaccaggi&layout=compact&bg_color=0d1117&title_color=f59e0b&text_color=e2e8f0&hide_border=true" alt="Top Languages" />
-</div>
-
-<!-- 💡 Tip: Se vuoi anche l'animazione "Snake" o "Pac-Man" che mangia i quadratini verdi dei tuoi commit, puoi aggiungere una GitHub Action (es. Platane/snk) e incollare qui il relativo SVG! -->
 
 ---
 
