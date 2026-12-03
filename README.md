@@ -1,6 +1,6 @@
 # Hey, I'm Giacomo 👋
 
-**Certified rabbit-hole explorer • Terminal dweller • Builder of slightly over-engineered tools**
+**Certified rabbit-hole explorer • Terminal dweller • Data Scientist & AI/ML Engineer | Open Source Contributor**
 
 I don't really do "surface level." If something catches my curiosity — whether it's how probabilistic data structures count billions of items in a few kilobytes, how to run local AI agents without leaking my API keys, or why a query takes 400ms instead of 40ms — I'll probably disappear for a weekend, read the source code, and come back with a new library or a pull request.
 
